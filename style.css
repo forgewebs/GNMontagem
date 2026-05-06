@@ -1,0 +1,256 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* HEADER */
+.topo{
+    background:#ffffff;
+    padding:20px 40px;
+    border-bottom:1px solid #ddd;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-area img{
+    height:60px;
+}
+
+.logo-area h1{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size:28px;
+    color:#333;
+}
+
+/* IMAGEM FULL TELA */
+.img-full{
+    width:100%;
+    height:50vh;
+    overflow:hidden;
+}
+
+.img-full img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* SEÇÕES BRANCAS */
+.branco{
+    background:#fff;
+    padding:80px 40px;
+    text-align:center;
+}
+
+.conteudo{
+    max-width:900px;
+    margin:0 auto;
+}
+
+/* BOTÃO */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* RODAPÉ */
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+.topo{
+    background:#fff;
+    padding:20px 40px;
+    border-bottom:1px solid #ddd;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.menu{
+    display:flex;
+    gap:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+.menu a:hover{
+    color:#b4b4b4;
+}
+
+/* Links do menu */
+.menu a {
+    text-decoration: none;
+    color: #000; /* ou branco, dependendo do seu fundo */
+    padding-bottom: 4px;
+}
+
+/* Sublinhado da página atual */
+.menu a.active {
+    border-bottom: 2px solid #000; /* troque para #fff se o fundo for escuro */
+}
+
+/* ===== AJUSTES PARA CELULAR ===== */
+@media (max-width: 768px) {
+
+    /* Tamanho geral das fontes */
+    body {
+        font-size: 18px;
+    }
+
+    .menu a {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    /* Ajuste das imagens full */
+    .img-full {
+        height: 45vh; /* diminui a altura no celular */
+    }
+
+    .img-full img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Ajuste das seções brancas */
+    .secao-branca {
+        padding: 30px 20px;
+    }
+}
+
+/* ===== CORREÇÃO REAL DE RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+
+    /* Força o texto a crescer */
+    body, p, a {
+        font-size: 18px !important;
+    }
+
+    h1 {
+        font-size: 28px !important;
+    }
+
+    h2 {
+        font-size: 24px !important;
+    }
+
+    /* Menu maior */
+    .menu a {
+        font-size: 20px !important;
+    }
+
+    /* Corrige as imagens gigantes */
+    .img-full {
+        height: 45vh !important;
+    }
+
+    .img-full img {
+        height: 100% !important;
+        object-fit: cover;
+    }
+
+    /* Seções brancas respirarem no celular */
+    .secao-branca {
+        padding: 30px 20px !important;
+    }
+
+}
+
+/* ===== HEADER MOBILE ORGANIZADO ===== */
+@media (max-width: 768px) {
+
+    .topo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 10px;
+    }
+
+    .logo-area {
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap; /* permite quebrar linha se não couber */
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 6px 8px;
+    }
+
+}
+
+/* ===== MENU MOBILE COM ROLAGEM LATERAL ===== */
+@media (max-width: 768px) {
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;           /* NÃO deixa quebrar linha */
+        overflow-x: auto;           /* ativa rolagem lateral */
+        white-space: nowrap;
+        gap: 14px;
+        width: 100%;
+        padding: 10px 0;
+        justify-content: flex-start;
+    }
+
+    .menu a {
+        flex: 0 0 auto;             /* impede encolher */
+        font-size: 14px;            /* menor, mas legível */
+        padding: 6px 10px;
+    }
+
+    /* Esconde a barra feia do scroll (fica suave) */
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+
+}
